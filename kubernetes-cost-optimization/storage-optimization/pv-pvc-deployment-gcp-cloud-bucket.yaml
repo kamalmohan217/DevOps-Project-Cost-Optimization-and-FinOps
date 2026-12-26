@@ -21,9 +21,9 @@ spec:
     - implicit-dirs
   csi:
     driver: gcsfuse.csi.storage.gke.io
-    volumeHandle: multi-architecture-cloud-bucket
+    volumeHandle: <PROVIDE-YOUR-GCP-BUCKET-NAME>
     volumeAttributes:
-      bucketName: multi-architecture-cloud-bucket
+      bucketName: <PROVIDE-YOUR-GCP-BUCKET-NAME>
 ---
 apiVersion: v1
 kind: PersistentVolumeClaim
